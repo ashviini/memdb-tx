@@ -1,0 +1,13 @@
+{
+    "name": "node-starter",
+    "version": "0.0.0",
+    "type": "module",
+    "scripts": {
+        "test": "vitest run"
+    },
+    "devDependencies": {
+        "@types/node": "^20.19.1",
+        "typescript": "^5.9.3",
+        "vitest": "^4.0.18"
+    }
+}
